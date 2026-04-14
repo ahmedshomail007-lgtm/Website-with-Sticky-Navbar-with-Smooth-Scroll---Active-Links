@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Task 5</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="logo">Ahmed Tech Co.</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home"     class="nav-link active">Home</a></li>
+        <li><a href="#about"    class="nav-link">About</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#gallery"  class="nav-link">Gallery</a></li>
+        <li><a href="#contact"  class="nav-link">Contact</a></li>
+      </ul>
+    </div>
+    <div class="progress-bar" id="progress-bar"></div>
+  </nav>
+
+  <section id="home" class="section section-home">
+    <div class="section-content">
+      <h1>Welcome Home</h1>
+      <p>This is the Home section. Scroll down to explore more.</p>
+      <a href="#about" class="btn">Explore More ↓</a>
+    </div>
+  </section>
+
+  <section id="about" class="section section-about">
+    <div class="section-content">
+      <h2>About Us</h2>
+      <p>We are a passionate team dedicated to building beautiful web experiences.</p>
+      <p>Our story started in 2020 in the capital of pakistan and we have been growing ever since.</p>
+    </div>
+  </section>
+
+  <section id="services" class="section section-services">
+    <div class="section-content">
+      <h2>Our Services</h2>
+      <div class="cards">
+        <div class="card">
+          <div class="card-icon">💻</div>
+          <h3>Web Development</h3>
+          <p>Building responsive and modern websites using the latest technologies.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">🎨</div>
+          <h3>UI/UX Design</h3>
+          <p>Crafting beautiful interfaces with great user experience in mind.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">📱</div>
+          <h3>Mobile Apps</h3>
+          <p>Developing cross-platform mobile applications for iOS and Android.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery" class="section section-gallery">
+    <div class="section-content">
+      <h2>Gallery</h2>
+      <div class="gallery-grid">
+        <div class="gallery-item">Project 1</div>
+        <div class="gallery-item">Project 2</div>
+        <div class="gallery-item">Project 3</div>
+        <div class="gallery-item">Project 4</div>
+        <div class="gallery-item">Project 5</div>
+        <div class="gallery-item">Project 6</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section section-contact">
+    <div class="section-content">
+      <h2>Contact Us</h2>
+      <p>Have a project in mind? We'd love to hear from you!</p>
+      <div class="contact-form">
+        <input type="text"  placeholder="Your Name" />
+        <input type="email" placeholder="Your Email" />
+        <textarea placeholder="Your Message" rows="5"></textarea>
+        <button class="btn">Send Message</button>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 MyBrand. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
